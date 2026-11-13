@@ -1,4 +1,4 @@
-# Tor state file last generated on 2026-11-05 10:45:10 local time
+# Tor state file last generated on 2026-11-13 09:58:53 local time
 # Other times below are in UTC
 # You *do not* need to edit this file.
 
@@ -23,45 +23,148 @@ CircuitBuildTimeBin 395 1
 CircuitBuildTimeBin 405 1
 CircuitBuildTimeBin 415 1
 CircuitBuildTimeBin 425 1
+CircuitBuildTimeBin 455 2
 CircuitBuildTimeBin 485 1
 CircuitBuildTimeBin 495 1
-CircuitBuildTimeBin 505 1
-CircuitBuildTimeBin 555 1
+CircuitBuildTimeBin 505 2
+CircuitBuildTimeBin 535 3
+CircuitBuildTimeBin 545 2
+CircuitBuildTimeBin 555 2
 CircuitBuildTimeBin 565 1
-CircuitBuildTimeBin 635 1
-CircuitBuildTimeBin 655 1
-CircuitBuildTimeBin 1025 1
-CircuitBuildTimeBin 1085 1
+CircuitBuildTimeBin 585 2
+CircuitBuildTimeBin 595 2
+CircuitBuildTimeBin 605 5
+CircuitBuildTimeBin 615 5
+CircuitBuildTimeBin 625 8
+CircuitBuildTimeBin 635 5
+CircuitBuildTimeBin 645 4
+CircuitBuildTimeBin 655 6
+CircuitBuildTimeBin 665 3
+CircuitBuildTimeBin 675 3
+CircuitBuildTimeBin 685 4
+CircuitBuildTimeBin 695 5
+CircuitBuildTimeBin 705 3
+CircuitBuildTimeBin 715 5
+CircuitBuildTimeBin 725 3
+CircuitBuildTimeBin 735 3
+CircuitBuildTimeBin 745 5
+CircuitBuildTimeBin 755 4
+CircuitBuildTimeBin 765 7
+CircuitBuildTimeBin 775 4
+CircuitBuildTimeBin 785 2
+CircuitBuildTimeBin 795 5
+CircuitBuildTimeBin 805 3
+CircuitBuildTimeBin 815 6
+CircuitBuildTimeBin 825 4
+CircuitBuildTimeBin 835 2
+CircuitBuildTimeBin 845 5
+CircuitBuildTimeBin 855 3
+CircuitBuildTimeBin 865 1
+CircuitBuildTimeBin 875 3
+CircuitBuildTimeBin 885 6
+CircuitBuildTimeBin 905 1
+CircuitBuildTimeBin 915 3
+CircuitBuildTimeBin 925 4
+CircuitBuildTimeBin 935 8
+CircuitBuildTimeBin 945 4
+CircuitBuildTimeBin 955 3
+CircuitBuildTimeBin 965 3
+CircuitBuildTimeBin 975 1
+CircuitBuildTimeBin 985 1
+CircuitBuildTimeBin 995 1
+CircuitBuildTimeBin 1005 1
+CircuitBuildTimeBin 1015 2
+CircuitBuildTimeBin 1025 5
+CircuitBuildTimeBin 1035 5
+CircuitBuildTimeBin 1045 2
+CircuitBuildTimeBin 1055 4
+CircuitBuildTimeBin 1085 3
+CircuitBuildTimeBin 1095 1
 CircuitBuildTimeBin 1105 2
-CircuitBuildTimeBin 1195 1
-CircuitBuildTimeBin 1375 1
-CircuitBuildTimeBin 1545 1
+CircuitBuildTimeBin 1125 1
+CircuitBuildTimeBin 1135 1
+CircuitBuildTimeBin 1145 6
+CircuitBuildTimeBin 1155 2
+CircuitBuildTimeBin 1165 1
+CircuitBuildTimeBin 1175 1
+CircuitBuildTimeBin 1195 3
+CircuitBuildTimeBin 1215 1
+CircuitBuildTimeBin 1225 2
+CircuitBuildTimeBin 1235 4
+CircuitBuildTimeBin 1255 3
+CircuitBuildTimeBin 1265 2
+CircuitBuildTimeBin 1275 2
+CircuitBuildTimeBin 1285 3
+CircuitBuildTimeBin 1295 2
+CircuitBuildTimeBin 1335 1
+CircuitBuildTimeBin 1365 1
+CircuitBuildTimeBin 1375 2
+CircuitBuildTimeBin 1385 1
+CircuitBuildTimeBin 1395 1
+CircuitBuildTimeBin 1405 1
+CircuitBuildTimeBin 1435 1
+CircuitBuildTimeBin 1465 1
+CircuitBuildTimeBin 1475 1
+CircuitBuildTimeBin 1485 1
+CircuitBuildTimeBin 1545 2
+CircuitBuildTimeBin 1625 1
+CircuitBuildTimeBin 1715 1
+CircuitBuildTimeBin 1735 1
+CircuitBuildTimeBin 1785 2
+CircuitBuildTimeBin 1815 1
+CircuitBuildTimeBin 1865 1
+CircuitBuildTimeBin 1875 1
+CircuitBuildTimeBin 2145 1
 CircuitBuildTimeBin 2185 1
 CircuitBuildTimeBin 2225 1
+CircuitBuildTimeBin 2255 1
+CircuitBuildTimeBin 2275 1
+CircuitBuildTimeBin 2295 1
 CircuitBuildTimeBin 2425 1
+CircuitBuildTimeBin 2655 1
+CircuitBuildTimeBin 2665 1
+CircuitBuildTimeBin 2845 1
 CircuitBuildTimeBin 3035 1
+CircuitBuildTimeBin 3045 1
 CircuitBuildTimeBin 3265 1
 CircuitBuildTimeBin 3425 1
 CircuitBuildTimeBin 3485 1
 CircuitBuildTimeBin 3495 1
 CircuitBuildTimeBin 3555 1
 CircuitBuildTimeBin 3745 1
+CircuitBuildTimeBin 3825 1
 CircuitBuildTimeBin 3835 1
 CircuitBuildTimeBin 3975 1
+CircuitBuildTimeBin 4075 1
 CircuitBuildTimeBin 4425 1
+CircuitBuildTimeBin 4475 1
 CircuitBuildTimeBin 4785 1
+CircuitBuildTimeBin 5295 1
+CircuitBuildTimeBin 5455 1
+CircuitBuildTimeBin 5575 1
+CircuitBuildTimeBin 6465 1
+CircuitBuildTimeBin 9635 1
+CircuitBuildTimeBin 10385 1
+CircuitBuildTimeBin 11895 1
+CircuitBuildTimeBin 11965 1
+CircuitBuildTimeBin 14195 1
+CircuitBuildTimeBin 14335 1
+CircuitBuildTimeBin 19255 1
 CircuitBuildTimeBin 34935 1
+CircuitBuildTimeBin 45885 1
+CircuitBuildTimeBin 46575 1
+CircuitBuildAbandonedCount 15
 Dormant 0
-Guard in=default rsa_id=EB8AF5E5E5E6B47364D691E719390049AEC8D423 nickname=schafferthedarklord sampled_on=2026-11-02T15:33:00 sampled_idx=0 sampled_by=0.4.9.15 listed=1 confirmed_on=2026-10-26T08:37:00 confirmed_idx=0 pb_use_attempts=75.000000 pb_use_successes=75.000000 pb_circ_attempts=234.000000 pb_circ_successes=171.000000 pb_successful_circuits_closed=170.000000 pb_collapsed_circuits=1.000000 pb_timeouts=12.000000
-Guard in=default rsa_id=8AABE512F9A6B068522088DA2F686B8E8B25F94D nickname=rhymefest sampled_on=2026-10-25T01:03:50 sampled_idx=1 sampled_by=0.4.9.15 listed=1 confirmed_on=2026-10-30T11:26:31 confirmed_idx=1 pb_use_attempts=77.000000 pb_use_successes=77.000000 pb_circ_attempts=239.000000 pb_circ_successes=182.000000 pb_successful_circuits_closed=181.000000 pb_collapsed_circuits=1.000000 pb_timeouts=10.000000
-Guard in=default rsa_id=04C9BA1E706B8839F3EC8756AD0562E16D22F540 nickname=bigboi sampled_on=2026-11-03T01:56:19 sampled_idx=2 sampled_by=0.4.9.15 listed=1 confirmed_on=2026-10-29T10:37:36 confirmed_idx=2
-Guard in=default rsa_id=82A09305C8D771663E070D8D5D479BCD48EA58A8 nickname=cyberbob sampled_on=2026-11-03T05:11:15 sampled_idx=3 sampled_by=0.4.9.15 listed=1
+Guard in=default rsa_id=EB8AF5E5E5E6B47364D691E719390049AEC8D423 nickname=schafferthedarklord sampled_on=2026-11-02T15:33:00 sampled_idx=0 sampled_by=0.4.9.15 unlisted_since=2026-11-11T11:36:47 listed=0 confirmed_on=2026-10-26T08:37:00 confirmed_idx=0 pb_use_attempts=75.000000 pb_use_successes=75.000000 pb_circ_attempts=234.000000 pb_circ_successes=171.000000 pb_successful_circuits_closed=170.000000 pb_collapsed_circuits=1.000000 pb_timeouts=12.000000
+Guard in=default rsa_id=8AABE512F9A6B068522088DA2F686B8E8B25F94D nickname=rhymefest sampled_on=2026-10-25T01:03:50 sampled_idx=1 sampled_by=0.4.9.15 unlisted_since=2026-11-11T12:52:47 listed=0 confirmed_on=2026-10-30T11:26:31 confirmed_idx=1 pb_use_attempts=77.000000 pb_use_successes=77.000000 pb_circ_attempts=239.000000 pb_circ_successes=182.000000 pb_successful_circuits_closed=181.000000 pb_collapsed_circuits=1.000000 pb_timeouts=10.000000
+Guard in=default rsa_id=04C9BA1E706B8839F3EC8756AD0562E16D22F540 nickname=bigboi sampled_on=2026-11-03T01:56:19 sampled_idx=2 sampled_by=0.4.9.15 listed=1 confirmed_on=2026-10-29T10:37:36 confirmed_idx=2 pb_use_attempts=23.000000 pb_use_successes=23.000000 pb_circ_attempts=114.000000 pb_circ_successes=44.000000 pb_successful_circuits_closed=44.000000 pb_timeouts=51.000000
+Guard in=default rsa_id=82A09305C8D771663E070D8D5D479BCD48EA58A8 nickname=cyberbob sampled_on=2026-11-03T05:11:15 sampled_idx=3 sampled_by=0.4.9.15 listed=1 confirmed_on=2026-11-09T19:56:06 confirmed_idx=3 pb_use_attempts=22.000000 pb_use_successes=22.000000 pb_circ_attempts=121.000000 pb_circ_successes=36.000000 pb_successful_circuits_closed=34.000000 pb_collapsed_circuits=2.000000 pb_timeouts=48.000000
 Guard in=default rsa_id=0C9B3C686421C5A8C20BAA0D7369CD929F43A174 nickname=nsaPwned sampled_on=2026-11-01T05:28:38 sampled_idx=4 sampled_by=0.4.9.15 listed=1
 Guard in=default rsa_id=9A88D6739698A0D08B1F4FE27AAF57EE08054F2F nickname=Gabara sampled_on=2026-11-01T04:27:07 sampled_idx=5 sampled_by=0.4.9.15 listed=1
 Guard in=default rsa_id=304A31977D9C2849AD1B5B613D433A0C3C77DC43 nickname=prsv sampled_on=2026-10-29T03:46:53 sampled_idx=6 sampled_by=0.4.9.15 listed=1
 Guard in=default rsa_id=08F90650CE12758841FBB3453EDDD2F9338BE5BC nickname=TorRelay2b sampled_on=2026-10-26T11:58:02 sampled_idx=7 sampled_by=0.4.9.15 listed=1
-Guard in=default rsa_id=27702E10A4CEF532E091F897555FF5FCEF297CC9 nickname=TorNode04dot2 sampled_on=2026-11-02T12:58:32 sampled_idx=8 sampled_by=0.4.9.15 listed=1
-Guard in=default rsa_id=24A818D9F1E09F1845FC1589DE5AAF15C8E0867E nickname=goingin sampled_on=2026-10-26T17:54:19 sampled_idx=9 sampled_by=0.4.9.15 listed=1
+Guard in=default rsa_id=27702E10A4CEF532E091F897555FF5FCEF297CC9 nickname=TorNode04dot2 sampled_on=2026-11-02T12:58:32 sampled_idx=8 sampled_by=0.4.9.15 unlisted_since=2026-11-12T06:34:03 listed=0
+Guard in=default rsa_id=24A818D9F1E09F1845FC1589DE5AAF15C8E0867E nickname=goingin sampled_on=2026-10-26T17:54:19 sampled_idx=9 sampled_by=0.4.9.15 unlisted_since=2026-11-13T07:02:19 listed=0
 Guard in=default rsa_id=083C52051140DB8AF770BD40C7C8883EFFF4CAF3 nickname=FightAntisemitism sampled_on=2026-10-29T19:36:09 sampled_idx=10 sampled_by=0.4.9.15 listed=1
 Guard in=default rsa_id=DD86B2DCFAADD7DFC02CA74AD8BF7B01518CAF26 nickname=vRelay3 sampled_on=2026-10-27T02:03:33 sampled_idx=11 sampled_by=0.4.9.15 listed=1
 Guard in=default rsa_id=4037FB14D227CBCD319923D6DF7F69D47044C2D4 nickname=ForDemocracy9 sampled_on=2026-10-26T18:39:33 sampled_idx=12 sampled_by=0.4.9.15 listed=1
@@ -74,7 +177,8 @@ Guard in=default rsa_id=68206772BC780033B304BF67A6EEF2315F92C858 nickname=myNice
 Guard in=default rsa_id=5C940084F783B02111CFBFCCDF6E02EA65A66EA4 nickname=NTH169R1 sampled_on=2026-10-26T15:27:29 sampled_idx=19 sampled_by=0.4.9.15 listed=1
 Guard in=default rsa_id=F290B88DA674A3BA7C1EA1EC1F1026449FA469B7 nickname=g0000p sampled_on=2026-10-25T21:34:16 sampled_idx=20 sampled_by=0.4.9.15 listed=1
 Guard in=default rsa_id=C58E7D5A430CF8043A6393FBF29BC564537F6F7C nickname=mase sampled_on=2026-10-30T23:34:53 sampled_idx=21 sampled_by=0.4.9.15 listed=1
-LastWritten 2026-11-05 09:45:10
-MinutesSinceUserActivity 1
+Guard in=default rsa_id=63E54B8F1FFD82F097B9CCE9E2CFF512DA80FB49 nickname=prsv sampled_on=2026-11-04T22:44:17 sampled_idx=22 sampled_by=0.4.9.15 listed=1
+Guard in=default rsa_id=B720A3F30865F1BC4EE71169902B08DEF07247FC nickname=plantasmagoria sampled_on=2026-11-07T08:57:42 sampled_idx=23 sampled_by=0.4.9.15 listed=1
+LastWritten 2026-11-13 08:58:53
 TorVersion Tor 0.4.9.15 (git-4d8efff53a86670b)
-TotalBuildTimes 60
+TotalBuildTimes 334

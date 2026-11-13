@@ -1,4 +1,4 @@
 SocksPort 0
-DataDirectory C:\Users\simon\Desktop\tor\data
-HiddenServiceDir C:\Users\simon\Desktop\tor\hidden_service
+DataDirectory C:\Users\simon\Desktop\LabRepo\NetSec\Lab01\Task5\tor\data
+HiddenServiceDir C:\Users\simon\Desktop\LabRepo\NetSec\Lab01\Task5\tor\hidden_service
 HiddenServicePort 80 127.0.0.1:8090

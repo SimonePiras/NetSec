@@ -8,6 +8,10 @@ import uuid
 HOST = "0.0.0.0"
 PORT = 8443
 
+CERT_DIR = "NetSec/Lab01/Task3/Certificate"
+MTLS_PORT = 8444
+
+
 cookies = {}
 
 
@@ -100,8 +104,6 @@ class RequestHandler(BaseHTTPRequestHandler):
         self.wfile.write(body)
 
 
-CERT_DIR = "NetSec/Lab01/Task3/Certificate"
-MTLS_PORT = 8444
 
 https_server = ThreadingHTTPServer((HOST, PORT), RequestHandler)
 
