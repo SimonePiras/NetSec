@@ -13,12 +13,12 @@ server.listen(10)
 server.settimeout(1.0)
 
 print(f"[+] Listening on port {bind_ip} : {bind_port}")
-dictionary = {}
 
 commands = ["NOTIFY"]
 
 val = 0xFE00
-val2 = 0x00
+
+
 def handle_client(client_socket):
     try:
         partial_data = ""
@@ -42,21 +42,23 @@ def handle_client(client_socket):
                     if command.split(" ")[0] in commands:
 
                         if command.startswith("NOTIFY"):
-                            global val, val2
+                            global val
                             handle = "0x0043"
-                            op = "FE"#val2.to_bytes(1, "little").hex()
-                            val2 += 1
+                            op = "00"
                             counter = val.to_bytes(2, "little").hex()
                             val += 1
                             challenge = command.split(" ")[2]
 
                             payload = bytes.fromhex(op + counter + challenge)
                             crc = zlib.crc32(payload).to_bytes(4, "little").hex()
-                            print(f"[+] CRC: {crc}")
-                            
-                            k = "f87787662556baadc13cc8"
-
                             frame = op + counter + challenge + crc
+
+                            p1 = op + "3503" + "916399d6"
+                            crc_test = zlib.crc32(bytes.fromhex(p1)).to_bytes(4, "little").hex()
+                            p1 = p1 + crc_test
+                            c1 = "064284f746cf6c930658f2"
+                            k = f"{int(p1, 16) ^ int(c1, 16):0{len(p1)}x}"
+
                             frame = f"{int(frame, 16) ^ int(k, 16):0{len(frame)}x}"
 
                             # WRITE 0x<command handle> <frame, 22 hex digits>
@@ -72,8 +74,6 @@ def handle_client(client_socket):
     finally:
         client_socket.close()
         print("[+] Client connection closed.\n")
-
-
 
 
 try:
