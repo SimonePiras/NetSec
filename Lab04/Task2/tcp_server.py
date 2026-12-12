@@ -42,23 +42,25 @@ def handle_client(client_socket):
                     if command.split(" ")[0] in commands:
 
                         if command.startswith("NOTIFY"):
+                            #new frame construction
                             global val
                             handle = "0x0043"
                             op = "00"
                             counter = val.to_bytes(2, "little").hex()
                             val += 1
                             challenge = command.split(" ")[2]
-
                             payload = bytes.fromhex(op + counter + challenge)
                             crc = zlib.crc32(payload).to_bytes(4, "little").hex()
                             frame = op + counter + challenge + crc
 
+                            # old frame reconstruction
                             p1 = op + "3503" + "916399d6"
                             crc_test = zlib.crc32(bytes.fromhex(p1)).to_bytes(4, "little").hex()
                             p1 = p1 + crc_test
                             c1 = "064284f746cf6c930658f2"
                             k = f"{int(p1, 16) ^ int(c1, 16):0{len(p1)}x}"
 
+                            # XOR the frame with the "key"
                             frame = f"{int(frame, 16) ^ int(k, 16):0{len(frame)}x}"
 
                             # WRITE 0x<command handle> <frame, 22 hex digits>
